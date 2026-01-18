@@ -1,0 +1,582 @@
+[
+  {
+    "title": "Les salutations et présentations",
+    "description": "Apprendre les salutations de base et se présenter en espagnol",
+    "level": "debutant",
+    "content": "VOCABULAIRE DE BASE:\n• Hola = Bonjour\n• Buenos días = Bonjour (matin)\n• Buenas tardes = Bonsoir (après-midi)\n• Buenas noches = Bonne nuit\n• Adiós = Au revoir\n• Hasta luego = À plus tard\n• Me llamo... = Je m'appelle...\n• ¿Cómo te llamas? = Comment tu t'appelles ?\n• Mucho gusto = Enchanté(e)\n• ¿Cómo estás? = Comment ça va ?\n• Muy bien, gracias = Très bien, merci\n\nEXEMPLES PRATIQUES:\n- Hola, me llamo María. ¿Cómo te llamas?\n- Buenos días, señor García. ¿Cómo está usted?\n- Mucho gusto en conocerte.\n- Hasta luego, que tengas un buen día.",
+    "exercises": [
+      {
+        "question": "Comment dit-on 'Bonjour' en espagnol le matin ?",
+        "options": ["Hola", "Buenos días", "Buenas tardes", "Adiós"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Que signifie '¿Cómo te llamas?' ?",
+        "options": ["Comment ça va ?", "Comment tu t'appelles ?", "Quel âge as-tu ?", "D'où viens-tu ?"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Quelle est la réponse appropriée à 'Mucho gusto' ?",
+        "options": ["Adiós", "Hola", "Igualmente", "Buenos días"],
+        "correct_answer": 2,
+        "points": 10
+      }
+    ]
+  },
+  {
+    "title": "Les nombres de 0 à 100",
+    "description": "Apprendre à compter et utiliser les nombres en espagnol",
+    "level": "debutant",
+    "content": "NOMBRES DE BASE (0-20):\n• 0 = cero\n• 1 = uno\n• 2 = dos\n• 3 = tres\n• 4 = cuatro\n• 5 = cinco\n• 6 = seis\n• 7 = siete\n• 8 = ocho\n• 9 = nueve\n• 10 = diez\n• 11 = once\n• 12 = doce\n• 13 = trece\n• 14 = catorce\n• 15 = quince\n• 16 = dieciséis\n• 17 = diecisiete\n• 18 = dieciocho\n• 19 = diecinueve\n• 20 = veinte\n\nDIZAINES:\n• 30 = treinta\n• 40 = cuarenta\n• 50 = cincuenta\n• 60 = sesenta\n• 70 = setenta\n• 80 = ochenta\n• 90 = noventa\n• 100 = cien\n\nEXEMPLES:\n- Tengo veinticinco años (J'ai 25 ans)\n- El libro cuesta quince euros (Le livre coûte 15 euros)",
+    "exercises": [
+      {
+        "question": "Comment dit-on '15' en espagnol ?",
+        "options": ["catorce", "quince", "dieciséis", "veinte"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Que signifie 'setenta' ?",
+        "options": ["60", "70", "80", "90"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Comment écrit-on '23' en espagnol ?",
+        "options": ["veinte y tres", "veintitrés", "treinta y tres", "veintitres"],
+        "correct_answer": 1,
+        "points": 10
+      }
+    ]
+  },
+  {
+    "title": "La famille et les relations",
+    "description": "Vocabulaire de la famille et des relations familiales",
+    "level": "debutant",
+    "content": "MEMBRES DE LA FAMILLE:\n• la familia = la famille\n• el padre/papá = le père/papa\n• la madre/mamá = la mère/maman\n• los padres = les parents\n• el hijo = le fils\n• la hija = la fille\n• los hijos = les enfants\n• el hermano = le frère\n• la hermana = la sœur\n• el abuelo = le grand-père\n• la abuela = la grand-mère\n• los abuelos = les grands-parents\n• el tío = l'oncle\n• la tía = la tante\n• el primo = le cousin\n• la prima = la cousine\n• el esposo/marido = le mari\n• la esposa/mujer = la femme\n\nEXPRESSIONS UTILES:\n• Mi familia es grande = Ma famille est grande\n• Tengo dos hermanos = J'ai deux frères\n• Mis abuelos viven en Madrid = Mes grands-parents vivent à Madrid",
+    "exercises": [
+      {
+        "question": "Comment dit-on 'grand-mère' en espagnol ?",
+        "options": ["abuela", "madre", "tía", "hermana"],
+        "correct_answer": 0,
+        "points": 10
+      },
+      {
+        "question": "Que signifie 'los hijos' ?",
+        "options": ["les fils", "les filles", "les enfants", "les frères"],
+        "correct_answer": 2,
+        "points": 10
+      },
+      {
+        "question": "Traduisez : 'J'ai une sœur'",
+        "options": ["Tengo una hermana", "Tengo un hermano", "Tengo una prima", "Tengo una hija"],
+        "correct_answer": 0,
+        "points": 10
+      }
+    ]
+  },
+  {
+    "title": "Les couleurs et les vêtements",
+    "description": "Apprendre les couleurs et le vocabulaire des vêtements",
+    "level": "debutant",
+    "content": "LES COULEURS:\n• rojo/roja = rouge\n• azul = bleu\n• verde = vert\n• amarillo/amarilla = jaune\n• negro/negra = noir\n• blanco/blanca = blanc\n• gris = gris\n• rosa = rose\n• morado/morada = violet\n• naranja = orange\n• marrón = marron\n\nLES VÊTEMENTS:\n• la ropa = les vêtements\n• la camisa = la chemise\n• la camiseta = le t-shirt\n• los pantalones = le pantalon\n• la falda = la jupe\n• el vestido = la robe\n• los zapatos = les chaussures\n• los calcetines = les chaussettes\n• la chaqueta = la veste\n• el abrigo = le manteau\n• el sombrero = le chapeau\n\nEXEMPLES:\n• Llevo una camisa azul = Je porte une chemise bleue\n• Me gustan los zapatos negros = J'aime les chaussures noires\n• ¿De qué color es tu vestido? = De quelle couleur est ta robe ?",
+    "exercises": [
+      {
+        "question": "Comment dit-on 'une chemise rouge' ?",
+        "options": ["una camisa roja", "una camisa rojo", "un camisa roja", "una camiseta roja"],
+        "correct_answer": 0,
+        "points": 10
+      },
+      {
+        "question": "Que signifie 'los calcetines' ?",
+        "options": ["les chaussures", "les chaussettes", "les pantalons", "les gants"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Quelle couleur est 'morado' ?",
+        "options": ["rouge", "bleu", "violet", "vert"],
+        "correct_answer": 2,
+        "points": 10
+      }
+    ]
+  },
+  {
+    "title": "Le corps humain",
+    "description": "Vocabulaire des parties du corps et expressions liées à la santé",
+    "level": "debutant",
+    "content": "PARTIES DU CORPS:\n• el cuerpo = le corps\n• la cabeza = la tête\n• el pelo/cabello = les cheveux\n• los ojos = les yeux\n• la nariz = le nez\n• la boca = la bouche\n• las orejas = les oreilles\n• el cuello = le cou\n• los brazos = les bras\n• las manos = les mains\n• los dedos = les doigts\n• las piernas = les jambes\n• los pies = les pieds\n• la espalda = le dos\n• el estómago = l'estomac\n\nEXPRESSIONS DE SANTÉ:\n• Me duele la cabeza = J'ai mal à la tête\n• Me duelen los pies = J'ai mal aux pieds\n• Estoy enfermo/enferma = Je suis malade\n• Me siento bien = Je me sens bien\n\nEXEMPLES:\n• Tengo los ojos azules = J'ai les yeux bleus\n• Ella tiene el pelo largo = Elle a les cheveux longs",
+    "exercises": [
+      {
+        "question": "Comment dit-on 'les yeux' en espagnol ?",
+        "options": ["las orejas", "los ojos", "la nariz", "la boca"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Que signifie 'Me duele la cabeza' ?",
+        "options": ["J'ai mal au ventre", "J'ai mal à la tête", "J'ai mal aux pieds", "Je suis fatigué"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Traduisez : 'J'ai mal aux pieds'",
+        "options": ["Me duelen las manos", "Me duelen los pies", "Me duele la espalda", "Me duelen las piernas"],
+        "correct_answer": 1,
+        "points": 10
+      }
+    ]
+  },
+  {
+    "title": "La maison et les meubles",
+    "description": "Vocabulaire de la maison, des pièces et des meubles",
+    "level": "debutant",
+    "content": "LA MAISON:\n• la casa = la maison\n• el apartamento = l'appartement\n• la habitación = la chambre\n• el dormitorio = la chambre à coucher\n• la cocina = la cuisine\n• el baño = la salle de bain\n• el salón = le salon\n• el comedor = la salle à manger\n• el jardín = le jardin\n• la terraza = la terrasse\n\nLES MEUBLES:\n• la mesa = la table\n• la silla = la chaise\n• el sofá = le canapé\n• la cama = le lit\n• el armario = l'armoire\n• la nevera = le réfrigérateur\n• la televisión = la télévision\n• la lámpara = la lampe\n• la ventana = la fenêtre\n• la puerta = la porte\n\nEXEMPLES:\n• Mi casa tiene tres dormitorios = Ma maison a trois chambres\n• La mesa está en el comedor = La table est dans la salle à manger\n• Hay un sofá grande en el salón = Il y a un grand canapé dans le salon",
+    "exercises": [
+      {
+        "question": "Comment dit-on 'la cuisine' en espagnol ?",
+        "options": ["el baño", "la cocina", "el comedor", "el salón"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Que signifie 'el armario' ?",
+        "options": ["la table", "la chaise", "l'armoire", "le lit"],
+        "correct_answer": 2,
+        "points": 10
+      },
+      {
+        "question": "Où trouve-t-on généralement 'la nevera' ?",
+        "options": ["en el dormitorio", "en la cocina", "en el baño", "en el jardín"],
+        "correct_answer": 1,
+        "points": 10
+      }
+    ]
+  },
+  {
+    "title": "Les transports et les voyages",
+    "description": "Vocabulaire des moyens de transport et expressions pour voyager",
+    "level": "debutant",
+    "content": "MOYENS DE TRANSPORT:\n• el coche/carro = la voiture\n• el autobús = l'autobus\n• el tren = le train\n• el avión = l'avion\n• el barco = le bateau\n• la bicicleta = le vélo\n• la moto = la moto\n• el taxi = le taxi\n• el metro = le métro\n• a pie = à pied\n\nVOCABULAIRE DE VOYAGE:\n• el viaje = le voyage\n• la estación = la gare\n• el aeropuerto = l'aéroport\n• el billete/boleto = le billet\n• la maleta = la valise\n• el pasaporte = le passeport\n• el hotel = l'hôtel\n\nEXPRESSIONS UTILES:\n• Voy en coche = Je vais en voiture\n• ¿Cómo vas al trabajo? = Comment vas-tu au travail ?\n• Viajo en tren = Je voyage en train\n• ¿Dónde está la estación? = Où est la gare ?",
+    "exercises": [
+      {
+        "question": "Comment dit-on 'l'avion' en espagnol ?",
+        "options": ["el tren", "el barco", "el avión", "el autobús"],
+        "correct_answer": 2,
+        "points": 10
+      },
+      {
+        "question": "Que signifie 'Voy a pie' ?",
+        "options": ["Je vais en voiture", "Je vais à pied", "Je vais en bus", "Je vais en vélo"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Où achète-t-on 'el billete' pour le train ?",
+        "options": ["en el hotel", "en la estación", "en el aeropuerto", "en el taxi"],
+        "correct_answer": 1,
+        "points": 10
+      }
+    ]
+  },
+  {
+    "title": "Les loisirs et les activités",
+    "description": "Vocabulaire des loisirs, sports et activités de temps libre",
+    "level": "debutant",
+    "content": "LOISIRS ET ACTIVITÉS:\n• los pasatiempos = les loisirs\n• leer = lire\n• escribir = écrire\n• escuchar música = écouter de la musique\n• ver la televisión = regarder la télévision\n• ir al cine = aller au cinéma\n• bailar = danser\n• cantar = chanter\n• cocinar = cuisiner\n• dibujar = dessiner\n• pintar = peindre\n• tocar un instrumento = jouer d'un instrument\n\nSPORTS:\n• el fútbol = le football\n• el baloncesto = le basketball\n• el tenis = le tennis\n• la natación = la natation\n• correr = courir\n• caminar = marcher\n• montar en bicicleta = faire du vélo\n\nEXPRESSIONS:\n• Me gusta leer = J'aime lire\n• ¿Qué te gusta hacer? = Qu'est-ce que tu aimes faire ?\n• En mi tiempo libre... = Dans mon temps libre...\n• Practico deportes = Je pratique des sports",
+    "exercises": [
+      {
+        "question": "Comment dit-on 'J'aime danser' ?",
+        "options": ["Me gusta bailar", "Me gusta cantar", "Me gusta leer", "Me gusta correr"],
+        "correct_answer": 0,
+        "points": 10
+      },
+      {
+        "question": "Que signifie 'tocar un instrumento' ?",
+        "options": ["écouter de la musique", "jouer d'un instrument", "chanter", "danser"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Quel sport est 'la natación' ?",
+        "options": ["le football", "le tennis", "la natation", "le basketball"],
+        "correct_answer": 2,
+        "points": 10
+      }
+    ]
+  },
+  {
+    "title": "Les professions et le travail",
+    "description": "Vocabulaire des métiers et expressions liées au travail",
+    "level": "debutant",
+    "content": "PROFESSIONS:\n• el trabajo = le travail\n• el médico/la médica = le médecin\n• el profesor/la profesora = le professeur\n• el enfermero/la enfermera = l'infirmier/ière\n• el cocinero/la cocinera = le cuisinier/ière\n• el policía = le policier\n• el bombero = le pompier\n• el abogado/la abogada = l'avocat(e)\n• el ingeniero/la ingeniera = l'ingénieur(e)\n• el vendedor/la vendedora = le vendeur/euse\n• el estudiante = l'étudiant(e)\n• el artista = l'artiste\n\nLIEUX DE TRAVAIL:\n• la oficina = le bureau\n• el hospital = l'hôpital\n• la escuela = l'école\n• la tienda = le magasin\n• el restaurante = le restaurant\n\nEXPRESSIONS:\n• ¿A qué te dedicas? = Que fais-tu comme travail ?\n• Soy médico = Je suis médecin\n• Trabajo en una oficina = Je travaille dans un bureau\n• ¿Dónde trabajas? = Où travailles-tu ?",
+    "exercises": [
+      {
+        "question": "Comment dit-on 'Je suis professeur' ?",
+        "options": ["Soy médico", "Soy profesor", "Soy estudiante", "Soy cocinero"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Où travaille généralement 'el enfermero' ?",
+        "options": ["en la escuela", "en el hospital", "en la tienda", "en la oficina"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Que signifie '¿A qué te dedicas?' ?",
+        "options": ["Comment tu t'appelles ?", "Quel âge as-tu ?", "Que fais-tu comme travail ?", "Où habites-tu ?"],
+        "correct_answer": 2,
+        "points": 10
+      }
+    ]
+  },
+  {
+    "title": "L'heure et les moments de la journée",
+    "description": "Apprendre à dire l'heure et exprimer les moments de la journée",
+    "level": "debutant",
+    "content": "DIRE L'HEURE:\n• ¿Qué hora es? = Quelle heure est-il ?\n• Es la una = Il est une heure\n• Son las dos = Il est deux heures\n• Son las tres y cuarto = Il est trois heures et quart\n• Son las cuatro y media = Il est quatre heures et demie\n• Son las cinco menos cuarto = Il est cinq heures moins le quart\n• Es mediodía = Il est midi\n• Es medianoche = Il est minuit\n\nMOMENTS DE LA JOURNÉE:\n• la mañana = le matin\n• la tarde = l'après-midi\n• la noche = la nuit/le soir\n• por la mañana = le matin\n• por la tarde = l'après-midi\n• por la noche = le soir/la nuit\n\nEXPRESSIONS TEMPORELLES:\n• temprano = tôt\n• tarde = tard\n• a tiempo = à l'heure\n• ¿A qué hora? = À quelle heure ?\n\nEXEMPLES:\n• Me levanto a las siete = Je me lève à sept heures\n• Ceno por la noche = Je dîne le soir\n• La clase es a las dos y media = Le cours est à deux heures et demie",
+    "exercises": [
+      {
+        "question": "Comment dit-on 'Il est trois heures et demie' ?",
+        "options": ["Son las tres y cuarto", "Son las tres y media", "Son las cuatro menos cuarto", "Es las tres y media"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Que signifie 'por la mañana' ?",
+        "options": ["le soir", "l'après-midi", "le matin", "la nuit"],
+        "correct_answer": 2,
+        "points": 10
+      },
+      {
+        "question": "Comment demande-t-on l'heure en espagnol ?",
+        "options": ["¿Cómo estás?", "¿Qué hora es?", "¿A qué hora?", "¿Cuándo es?"],
+        "correct_answer": 1,
+        "points": 10
+      }
+    ]
+  },
+  {
+    "title": "Le passé composé (pretérito perfecto)",
+    "description": "Formation et usage du passé composé en espagnol",
+    "level": "intermediaire",
+    "content": "FORMATION DU PASSÉ COMPOSÉ:\nAuxiliaire HABER + Participe passé\n\nCONJUGAISON DE HABER:\n• yo he\n• tú has\n• él/ella/usted ha\n• nosotros/as hemos\n• vosotros/as habéis\n• ellos/ellas/ustedes han\n\nPARTICIPES PASSÉS RÉGULIERS:\n• Verbes en -AR: -ado (hablar → hablado)\n• Verbes en -ER: -ido (comer → comido)\n• Verbes en -IR: -ido (vivir → vivido)\n\nPARTICIPES PASSÉS IRRÉGULIERS:\n• hacer → hecho\n• decir → dicho\n• ver → visto\n• escribir → escrito\n• abrir → abierto\n• poner → puesto\n• volver → vuelto\n• morir → muerto\n\nUSAGE:\nActions récentes ou liées au présent\n\nEXEMPLES:\n• He comido paella hoy = J'ai mangé de la paella aujourd'hui\n• ¿Has visto la película? = As-tu vu le film ?\n• Hemos viajado mucho este año = Nous avons beaucoup voyagé cette année",
+    "exercises": [
+      {
+        "question": "Conjuguez 'comer' au passé composé pour 'yo'",
+        "options": ["he comido", "has comido", "ha comido", "hemos comido"],
+        "correct_answer": 0,
+        "points": 15
+      },
+      {
+        "question": "Quel est le participe passé de 'hacer' ?",
+        "options": ["hacido", "hecho", "hacido", "hacido"],
+        "correct_answer": 1,
+        "points": 15
+      },
+      {
+        "question": "Traduisez : 'Nous avons écrit une lettre'",
+        "options": ["Hemos escrito una carta", "Habemos escrito una carta", "Hemos escribido una carta", "Hemos escrito un carta"],
+        "correct_answer": 0,
+        "points": 15
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": ["¿Has visto la película?", "¿Tienes visto la película?", "¿Eres visto la película?", "¿Estás visto la película?"],
+        "correct_answer": 0,
+        "points": 15
+      }
+    ]
+  },
+  {
+    "title": "L'imparfait (pretérito imperfecto)",
+    "description": "Formation et usage de l'imparfait en espagnol",
+    "level": "intermediaire",
+    "content": "FORMATION DE L'IMPARFAIT:\n\nVERBES EN -AR (hablar):\n• yo hablaba\n• tú hablabas\n• él/ella/usted hablaba\n• nosotros/as hablábamos\n• vosotros/as hablabais\n• ellos/ellas/ustedes hablaban\n\nVERBES EN -ER/-IR (comer/vivir):\n• yo comía/vivía\n• tú comías/vivías\n• él/ella/usted comía/vivía\n• nosotros/as comíamos/vivíamos\n• vosotros/as comíais/vivíais\n• ellos/ellas/ustedes comían/vivían\n\nVERBES IRRÉGULIERS:\n• SER: era, eras, era, éramos, erais, eran\n• IR: iba, ibas, iba, íbamos, ibais, iban\n• VER: veía, veías, veía, veíamos, veíais, veían\n\nUSAGES:\n1. Actions habituelles dans le passé\n2. Descriptions dans le passé\n3. Actions en cours dans le passé\n\nEXEMPLES:\n• Cuando era niño, jugaba fútbol = Quand j'étais enfant, je jouais au football\n• La casa era muy grande = La maison était très grande\n• Mientras estudiaba, escuchaba música = Pendant que j'étudiais, j'écoutais de la musique",
+    "exercises": [
+      {
+        "question": "Conjuguez 'vivir' à l'imparfait pour 'nosotros'",
+        "options": ["vivimos", "vivíamos", "vivamos", "vivíemos"],
+        "correct_answer": 1,
+        "points": 15
+      },
+      {
+        "question": "Comment dit-on 'j'étais' en espagnol ?",
+        "options": ["fui", "era", "estaba", "soy"],
+        "correct_answer": 1,
+        "points": 15
+      },
+      {
+        "question": "Traduisez : 'Ils allaient à l'école'",
+        "options": ["Fueron a la escuela", "Van a la escuela", "Iban a la escuela", "Irán a la escuela"],
+        "correct_answer": 2,
+        "points": 15
+      },
+      {
+        "question": "Quelle phrase exprime une habitude passée ?",
+        "options": ["Ayer comí paella", "Todos los días comía paella", "Mañana comeré paella", "He comido paella"],
+        "correct_answer": 1,
+        "points": 15
+      }
+    ]
+  },
+  {
+    "title": "Le futur simple",
+    "description": "Formation et usage du futur simple en espagnol",
+    "level": "intermediaire",
+    "content": "FORMATION DU FUTUR SIMPLE:\nInfinitif + terminaisons du futur\n\nTERMINAISONS:\n• yo -é\n• tú -ás\n• él/ella/usted -á\n• nosotros/as -emos\n• vosotros/as -éis\n• ellos/ellas/ustedes -án\n\nVERBES RÉGULIERS:\n• hablar: hablaré, hablarás, hablará...\n• comer: comeré, comerás, comerá...\n• vivir: viviré, vivirás, vivirá...\n\nVERBES IRRÉGULIERS (changement de radical):\n• decir → diré, dirás, dirá...\n• hacer → haré, harás, hará...\n• poder → podré, podrás, podrá...\n• poner → pondré, pondrás, pondrá...\n• querer → querré, querrás, querrá...\n• saber → sabré, sabrás, sabrá...\n• salir → saldré, saldrás, saldrá...\n• tener → tendré, tendrás, tendrá...\n• venir → vendré, vendrás, vendrá...\n\nUSAGES:\n1. Actions futures\n2. Probabilité au présent\n3. Promesses et prédictions\n\nEXEMPLES:\n• Mañana iré al cine = Demain j'irai au cinéma\n• ¿Qué harás el fin de semana? = Que feras-tu le week-end ?\n• Serán las tres = Il doit être trois heures (probabilité)",
+    "exercises": [
+      {
+        "question": "Conjuguez 'tener' au futur pour 'yo'",
+        "options": ["teneré", "tendré", "tenré", "teniré"],
+        "correct_answer": 1,
+        "points": 15
+      },
+      {
+        "question": "Comment dit-on 'nous viendrons' ?",
+        "options": ["venimos", "vinimos", "vendremos", "veniríamos"],
+        "correct_answer": 2,
+        "points": 15
+      },
+      {
+        "question": "Traduisez : 'Tu pourras venir'",
+        "options": ["Puedes venir", "Podrás venir", "Pudiste venir", "Podrías venir"],
+        "correct_answer": 1,
+        "points": 15
+      },
+      {
+        "question": "Quelle phrase exprime une probabilité au présent ?",
+        "options": ["Juan está en casa", "Juan estará en casa", "Juan estuvo en casa", "Juan estaría en casa"],
+        "correct_answer": 1,
+        "points": 15
+      }
+    ]
+  },
+  {
+    "title": "Les prépositions de lieu et de temps",
+    "description": "Usage des prépositions pour exprimer le lieu et le temps",
+    "level": "intermediaire",
+    "content": "PRÉPOSITIONS DE LIEU:\n• en = dans, à (lieu où on est)\n• a = à (direction, mouvement)\n• de = de (provenance)\n• sobre = sur\n• bajo = sous\n• entre = entre\n• delante de = devant\n• detrás de = derrière\n• al lado de = à côté de\n• cerca de = près de\n• lejos de = loin de\n• dentro de = à l'intérieur de\n• fuera de = à l'extérieur de\n• encima de = au-dessus de\n• debajo de = en dessous de\n\nPRÉPOSITIONS DE TEMPS:\n• a = à (heure précise)\n• en = en (mois, années, saisons)\n• por = pendant (parties du jour)\n• durante = pendant (durée)\n• desde = depuis\n• hasta = jusqu'à\n• antes de = avant de\n• después de = après\n• durante = pendant\n\nEXEMPLES DE LIEU:\n• El libro está sobre la mesa = Le livre est sur la table\n• Voy a Madrid = Je vais à Madrid\n• Vengo de Barcelona = Je viens de Barcelone\n\nEXEMPLES DE TEMPS:\n• La cita es a las tres = Le rendez-vous est à trois heures\n• En verano hace calor = En été il fait chaud\n• Trabajo desde las nueve hasta las cinco = Je travaille de neuf heures à cinq heures",
+    "exercises": [
+      {
+        "question": "Quelle préposition utilise-t-on avec les heures ?",
+        "options": ["en", "a", "por", "durante"],
+        "correct_answer": 1,
+        "points": 15
+      },
+      {
+        "question": "Traduisez : 'Le chat est sous la table'",
+        "options": ["El gato está sobre la mesa", "El gato está bajo la mesa", "El gato está en la mesa", "El gato está delante de la mesa"],
+        "correct_answer": 1,
+        "points": 15
+      },
+      {
+        "question": "Comment dit-on 'Je vais à l'école' ?",
+        "options": ["Voy en la escuela", "Voy de la escuela", "Voy a la escuela", "Voy por la escuela"],
+        "correct_answer": 2,
+        "points": 15
+      },
+      {
+        "question": "Quelle préposition utilise-t-on pour 'pendant l'été' ?",
+        "options": ["por el verano", "en verano", "a verano", "de verano"],
+        "correct_answer": 1,
+        "points": 15
+      }
+    ]
+  },
+  {
+    "title": "Les pronoms compléments",
+    "description": "Usage des pronoms compléments d'objet direct et indirect",
+    "level": "intermediaire",
+    "content": "PRONOMS COMPLÉMENTS D'OBJET DIRECT (COD):\n• me = me\n• te = te\n• lo/la = le/la (lui/elle)\n• nos = nous\n• os = vous\n• los/las = les (eux/elles)\n\nPRONOMS COMPLÉMENTS D'OBJET INDIRECT (COI):\n• me = me (à moi)\n• te = te (à toi)\n• le = lui (à lui/elle)\n• nos = nous (à nous)\n• os = vous (à vous)\n• les = leur (à eux/elles)\n\nPLACEMENT:\n1. Avant le verbe conjugué\n2. Après et attaché à l'infinitif\n3. Après et attaché au gérondif\n4. Après et attaché à l'impératif affirmatif\n\nEXEMPLES COD:\n• ¿Ves a María? Sí, la veo = Tu vois María ? Oui, je la vois\n• Compré el libro → Lo compré = J'ai acheté le livre → Je l'ai acheté\n\nEXEMPLES COI:\n• Le doy el libro (a él) = Je lui donne le livre\n• Nos escriben cartas = Ils nous écrivent des lettres\n\nDOUBLE PRONOM:\nCOI + COD (le/les → se devant lo/la/los/las)\n• Se lo doy = Je le lui donne\n• Se las envío = Je les leur envoie",
+    "exercises": [
+      {
+        "question": "Remplacez par un pronom : 'Veo a Juan'",
+        "options": ["Le veo", "Lo veo", "La veo", "Les veo"],
+        "correct_answer": 1,
+        "points": 15
+      },
+      {
+        "question": "Comment dit-on 'Je lui parle' (à elle) ?",
+        "options": ["La hablo", "Le hablo", "Les hablo", "Lo hablo"],
+        "correct_answer": 1,
+        "points": 15
+      },
+      {
+        "question": "Transformez : 'Doy el libro a María'",
+        "options": ["Le doy el libro", "La doy el libro", "Se doy el libro", "Les doy el libro"],
+        "correct_answer": 0,
+        "points": 15
+      },
+      {
+        "question": "Comment dit-on 'Je le lui donne' ?",
+        "options": ["Le lo doy", "Se lo doy", "Lo le doy", "Se le doy"],
+        "correct_answer": 1,
+        "points": 15
+      }
+    ]
+  },
+  {
+    "title": "La comparaison",
+    "description": "Exprimer la comparaison et le superlatif en espagnol",
+    "level": "intermediaire",
+    "content": "COMPARATIF D'ÉGALITÉ:\n• tan + adjectif + como = aussi... que\n• tanto/a/os/as + nom + como = autant de... que\n• verbe + tanto como = autant que\n\nCOMPARATIF DE SUPÉRIORITÉ:\n• más + adjectif + que = plus... que\n• más + nom + que = plus de... que\n• verbe + más que = plus que\n\nCOMPARATIF D'INFÉRIORITÉ:\n• menos + adjectif + que = moins... que\n• menos + nom + que = moins de... que\n• verbe + menos que = moins que\n\nCOMPARATIFS IRRÉGULIERS:\n• bueno → mejor = meilleur\n• malo → peor = pire\n• grande → mayor = plus grand (âge)\n• pequeño → menor = plus petit (âge)\n\nSUPERLATIF RELATIF:\n• el/la/los/las + más/menos + adjectif + de\n• el/la/los/las + mejor/peor + de\n\nSUPERLATIF ABSOLU:\n• muy + adjectif\n• adjectif + -ísimo/a\n\nEXEMPLES:\n• Juan es tan alto como Pedro = Juan est aussi grand que Pedro\n• Esta casa es más grande que aquella = Cette maison est plus grande que celle-là\n• Es el estudiante más inteligente de la clase = C'est l'étudiant le plus intelligent de la classe\n• Está contentísimo = Il est très content",
+    "exercises": [
+      {
+        "question": "Comment dit-on 'plus intelligent que' ?",
+        "options": ["tan inteligente como", "más inteligente que", "menos inteligente que", "muy inteligente"],
+        "correct_answer": 1,
+        "points": 15
+      },
+      {
+        "question": "Quel est le comparatif de 'bueno' ?",
+        "options": ["más bueno", "mejor", "buenísimo", "muy bueno"],
+        "correct_answer": 1,
+        "points": 15
+      },
+      {
+        "question": "Traduisez : 'Elle est aussi grande que moi'",
+        "options": ["Ella es más alta que yo", "Ella es tan alta como yo", "Ella es menos alta que yo", "Ella es la más alta"],
+        "correct_answer": 1,
+        "points": 15
+      },
+      {
+        "question": "Comment forme-t-on le superlatif absolu de 'fácil' ?",
+        "options": ["muy fácil", "facilísimo", "más fácil", "les deux premières réponses"],
+        "correct_answer": 3,
+        "points": 15
+      }
+    ]
+  },
+  {
+    "title": "Le subjonctif présent",
+    "description": "Formation et usage du subjonctif présent en espagnol",
+    "level": "avancee",
+    "content": "FORMATION DU SUBJONCTIF PRÉSENT:\nBase : 1ère personne du présent de l'indicatif\n\nTERMINAISONS:\nVerbes en -AR : -e, -es, -e, -emos, -éis, -en\nVerbes en -ER/-IR : -a, -as, -a, -amos, -áis, -an\n\nEXEMPLES RÉGULIERS:\n• hablar → hable, hables, hable, hablemos, habléis, hablen\n• comer → coma, comas, coma, comamos, comáis, coman\n• vivir → viva, vivas, viva, vivamos, viváis, vivan\n\nVERBES IRRÉGULIERS IMPORTANTS:\n• ser → sea, seas, sea, seamos, seáis, sean\n• estar → esté, estés, esté, estemos, estéis, estén\n• ir → vaya, vayas, vaya, vayamos, vayáis, vayan\n• saber → sepa, sepas, sepa, sepamos, sepáis, sepan\n• dar → dé, des, dé, demos, deis, den\n• haber → haya, hayas, haya, hayamos, hayáis, hayan\n\nUSAGES PRINCIPAUX:\n1. Après des expressions de sentiment : Me alegra que...\n2. Après des expressions de doute : Dudo que...\n3. Après des expressions de volonté : Quiero que...\n4. Après des expressions d'opinion négative : No creo que...\n5. Dans certaines propositions temporelles : Cuando llegue...\n\nEXEMPLES:\n• Espero que tengas suerte = J'espère que tu aies de la chance\n• No creo que venga = Je ne crois pas qu'il vienne\n• Es importante que estudies = Il est important que tu étudies",
+    "exercises": [
+      {
+        "question": "Conjuguez 'tener' au subjonctif pour 'yo'",
+        "options": ["tengo", "tenga", "tuve", "tendré"],
+        "correct_answer": 1,
+        "points": 20
+      },
+      {
+        "question": "Complétez : 'Espero que _____ (venir) mañana'",
+        "options": ["viene", "vendrá", "venga", "vino"],
+        "correct_answer": 2,
+        "points": 20
+      },
+      {
+        "question": "Après quelle expression utilise-t-on le subjonctif ?",
+        "options": ["Creo que", "Es cierto que", "Dudo que", "Sé que"],
+        "correct_answer": 2,
+        "points": 20
+      },
+      {
+        "question": "Traduisez : 'Il est possible qu'il pleuve'",
+        "options": ["Es posible que llueve", "Es posible que llueva", "Es posible que llovió", "Es posible que lloverá"],
+        "correct_answer": 1,
+        "points": 20
+      }
+    ]
+  },
+  {
+    "title": "Le conditionnel",
+    "description": "Formation et usage du conditionnel en espagnol",
+    "level": "avancee",
+    "content": "FORMATION DU CONDITIONNEL:\nInfinitif + terminaisons de l'imparfait de HABER\n\nTERMINAISONS:\n• yo -ía\n• tú -ías\n• él/ella/usted -ía\n• nosotros/as -íamos\n• vosotros/as -íais\n• ellos/ellas/ustedes -ían\n\nVERBES RÉGULIERS:\n• hablar → hablaría, hablarías, hablaría...\n• comer → comería, comerías, comería...\n• vivir → viviría, vivirías, viviría...\n\nVERBES IRRÉGULIERS (même radical qu'au futur):\n• decir → diría\n• hacer → haría\n• poder → podría\n• poner → pondría\n• querer → querría\n• saber → sabría\n• salir → saldría\n• tener → tendría\n• venir → vendría\n\nUSAGES:\n1. Politesse : ¿Podrías ayudarme?\n2. Hypothèse irréelle : Si tuviera dinero, viajaría\n3. Probabilité dans le passé : Serían las tres\n4. Conseil : Deberías estudiar más\n5. Désir : Me gustaría ir al cine\n\nPHRASES HYPOTHÉTIQUES:\n• Si + imparfait du subjonctif + conditionnel\n• Si tuviera tiempo, leería más = Si j'avais le temps, je lirais plus\n\nEXEMPLES:\n• ¿Podrías prestarme tu coche? = Pourrais-tu me prêter ta voiture ?\n• Me encantaría conocer España = J'adorerais connaître l'Espagne\n• Deberías llamar a tu madre = Tu devrais appeler ta mère",
+    "exercises": [
+      {
+        "question": "Conjuguez 'poder' au conditionnel pour 'tú'",
+        "options": ["puedes", "podrías", "pudiste", "podrás"],
+        "correct_answer": 1,
+        "points": 20
+      },
+      {
+        "question": "Comment dit-on poliment 'Voulez-vous m'aider ?' ?",
+        "options": ["¿Quiere ayudarme?", "¿Querría ayudarme?", "¿Quiso ayudarme?", "¿Querrá ayudarme?"],
+        "correct_answer": 1,
+        "points": 20
+      },
+      {
+        "question": "Complétez la phrase hypothétique : 'Si _____ (tener) dinero, compraría una casa'",
+        "options": ["tengo", "tuve", "tuviera", "tendré"],
+        "correct_answer": 2,
+        "points": 20
+      },
+      {
+        "question": "Traduisez : 'Tu devrais étudier plus'",
+        "options": ["Debes estudiar más", "Deberías estudiar más", "Debiste estudiar más", "Deberás estudiar más"],
+        "correct_answer": 1,
+        "points": 20
+      }
+    ]
+  },
+  {
+    "title": "Expressions idiomatiques courantes",
+    "description": "Expressions idiomatiques et phrases faites en espagnol",
+    "level": "avancee",
+    "content": "EXPRESSIONS AVEC 'TENER':\n• tener hambre = avoir faim\n• tener sed = avoir soif\n• tener sueño = avoir sommeil\n• tener frío = avoir froid\n• tener calor = avoir chaud\n• tener miedo = avoir peur\n• tener prisa = être pressé\n• tener razón = avoir raison\n• tener suerte = avoir de la chance\n• tener ganas de = avoir envie de\n\nEXPRESSIONS AVEC 'HACER':\n• hacer caso = faire attention\n• hacer cola = faire la queue\n• hacer daño = faire mal\n• hacer falta = manquer, avoir besoin\n• hacer gracia = faire rire\n• hacer las paces = se réconcilier\n• hacer un viaje = faire un voyage\n• hacerse tarde = se faire tard\n\nEXPRESSIONS DIVERSES:\n• a menudo = souvent\n• de vez en cuando = de temps en temps\n• por supuesto = bien sûr\n• sin embargo = cependant\n• en cambio = en revanche\n• por lo tanto = par conséquent\n• de repente = soudain\n• a lo mejor = peut-être\n• qué lástima = quel dommage\n• no hay de qué = de rien\n\nEXPRESSIONS TEMPORELLES:\n• dentro de poco = dans peu de temps\n• hace poco = il y a peu\n• de momento = pour le moment\n• por ahora = pour l'instant\n• en seguida = tout de suite\n\nEXEMPLES EN CONTEXTE:\n• Tengo mucha hambre, vamos a comer = J'ai très faim, allons manger\n• Hace falta estudiar más = Il faut étudier plus\n• De repente empezó a llover = Soudain il s'est mis à pleuvoir",
+    "exercises": [
+      {
+        "question": "Que signifie 'tener ganas de' ?",
+        "options": ["avoir peur de", "avoir envie de", "avoir besoin de", "avoir l'habitude de"],
+        "correct_answer": 1,
+        "points": 20
+      },
+      {
+        "question": "Comment dit-on 'faire la queue' ?",
+        "options": ["hacer caso", "hacer cola", "hacer falta", "hacer daño"],
+        "correct_answer": 1,
+        "points": 20
+      },
+      {
+        "question": "Que signifie 'de vez en cuando' ?",
+        "options": ["toujours", "jamais", "de temps en temps", "tout le temps"],
+        "correct_answer": 2,
+        "points": 20
+      },
+      {
+        "question": "Comment répond-on à 'gracias' ?",
+        "options": ["por favor", "de nada", "perdón", "con permiso"],
+        "correct_answer": 1,
+        "points": 20
+      }
+    ]
+  },
+  {
+    "title": "Culture hispanique : fêtes et traditions",
+    "description": "Découverte des principales fêtes et traditions du monde hispanique",
+    "level": "avancee",
+    "content": "FÊTES RELIGIEUSES ET TRADITIONNELLES:\n\nSEMANA SANTA (Semaine Sainte):\n• Célébration importante dans tout le monde hispanique\n• Processions spectaculaires en Espagne (Séville, Málaga)\n• Traditions culinaires : torrijas, pestiños\n• Vocabulaire : procesión, nazareno, paso, saeta\n\nDÍA DE LOS MUERTOS (Mexique):\n• 1er et 2 novembre\n• Honorer les défunts avec joie\n• Ofrendas (autels) avec photos, fleurs, nourriture\n• Calaveras de azúcar, pan de muerto\n• Patrimoine UNESCO depuis 2008\n\nLAS FALLAS (Valence, Espagne):\n• 15-19 mars\n• Sculptures géantes en carton (ninots)\n• La Cremà : destruction par le feu\n• Patrimoine UNESCO\n\nLA TOMATINA (Buñol, Espagne):\n• Dernier mercredi d'août\n• Bataille de tomates géante\n• Tradition depuis 1945\n\nFÊTES NATIONALES:\n• 12 octobre : Día de la Hispanidad (Espagne)\n• 16 septembre : Día de la Independencia (Mexique)\n• 9 juillet : Día de la Independencia (Argentine)\n• 20 juillet : Día de la Independencia (Colombie)\n\nTRADITIONS CULINAIRES:\n• Tapas (Espagne) : petites portions partagées\n• Paella (Valence) : riz aux fruits de mer ou viande\n• Empanadas (Argentine) : chaussons farcis\n• Tacos (Mexique) : tortillas garnies\n• Churros con chocolate : beignets au chocolat chaud\n\nMUSIQUE ET DANSE:\n• Flamenco (Andalousie) : chant, guitare, danse\n• Tango (Argentine) : danse de couple passionnée\n• Salsa (Caraïbes) : musique et danse rythmées\n• Mariachi (Mexique) : musique traditionnelle",
+    "exercises": [
+      {
+        "question": "Quand célèbre-t-on le Día de los Muertos ?",
+        "options": ["31 octobre", "1er et 2 novembre", "25 décembre", "6 janvier"],
+        "correct_answer": 1,
+        "points": 20
+      },
+      {
+        "question": "Que sont les 'ninots' dans les Fallas ?",
+        "options": ["des danses", "des chants", "des sculptures", "des plats"],
+        "correct_answer": 2,
+        "points": 20
+      },
+      {
+        "question": "D'où vient la paella ?",
+        "options": ["d'Andalousie", "de Catalogne", "de Valence", "de Madrid"],
+        "correct_answer": 2,
+        "points": 20
+      },
+      {
+        "question": "Quel style musical est originaire d'Argentine ?",
+        "options": ["le flamenco", "la salsa", "le tango", "le mariachi"],
+        "correct_answer": 2,
+        "points": 20
+      }
+    ]
+  }
+]

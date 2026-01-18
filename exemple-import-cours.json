@@ -1,0 +1,94 @@
+[
+  {
+    "title": "Les couleurs",
+    "description": "Apprendre les couleurs de base en espagnol",
+    "level": "debutant",
+    "content": "rojo = rouge\nazul = bleu\nverde = vert\namarillo = jaune\nblanco = blanc\nnegro = noir\nrosa = rose\nnaranja = orange",
+    "exercises": [
+      {
+        "question": "Comment dit-on 'rouge' en espagnol ?",
+        "options": ["rojo", "azul", "verde", "amarillo"],
+        "correct_answer": 0,
+        "points": 10
+      },
+      {
+        "question": "Quelle couleur correspond à 'azul' ?",
+        "options": ["rouge", "bleu", "vert", "jaune"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Comment dit-on 'blanc' en espagnol ?",
+        "options": ["negro", "blanco", "rosa", "naranja"],
+        "correct_answer": 1,
+        "points": 10
+      }
+    ]
+  },
+  {
+    "title": "La famille",
+    "description": "Vocabulaire de la famille en espagnol",
+    "level": "debutant",
+    "content": "padre = père\nmadre = mère\nhijo = fils\nhija = fille\nhermano = frère\nhermana = sœur\nabuelo = grand-père\nabuela = grand-mère\ntío = oncle\ntía = tante",
+    "exercises": [
+      {
+        "question": "Comment dit-on 'mère' en espagnol ?",
+        "options": ["padre", "madre", "hermana", "abuela"],
+        "correct_answer": 1,
+        "points": 10
+      },
+      {
+        "question": "Que signifie 'hermano' ?",
+        "options": ["père", "fils", "frère", "oncle"],
+        "correct_answer": 2,
+        "points": 10
+      }
+    ]
+  },
+  {
+    "title": "Les verbes irréguliers",
+    "description": "Conjugaison des verbes irréguliers courants",
+    "level": "intermediaire",
+    "content": "SER (être):\nYo soy\nTú eres\nÉl/ella es\nNosotros somos\nVosotros sois\nEllos son\n\nTENER (avoir):\nYo tengo\nTú tienes\nÉl/ella tiene\nNosotros tenemos\nVosotros tenéis\nEllos tienen",
+    "exercises": [
+      {
+        "question": "Conjuguez 'ser' à la première personne du singulier",
+        "options": ["soy", "eres", "es", "somos"],
+        "correct_answer": 0,
+        "points": 15
+      },
+      {
+        "question": "Comment conjugue-t-on 'tener' pour 'nosotros' ?",
+        "options": ["tengo", "tienes", "tenemos", "tienen"],
+        "correct_answer": 2,
+        "points": 15
+      },
+      {
+        "question": "Quelle est la conjugaison de 'ser' pour 'ellos' ?",
+        "options": ["somos", "sois", "son", "es"],
+        "correct_answer": 2,
+        "points": 15
+      }
+    ]
+  },
+  {
+    "title": "L'imparfait du subjonctif",
+    "description": "Formation et usage de l'imparfait du subjonctif",
+    "level": "avancee",
+    "content": "Formation de l'imparfait du subjonctif:\n- Prendre la 3e personne du pluriel du passé simple\n- Enlever la terminaison -ron\n- Ajouter les terminaisons: -ra, -ras, -ra, -ramos, -rais, -ran\n\nExemple avec HABLAR:\nEllos hablaron → habla-\nQue yo hablara\nQue tú hablaras\nQue él hablara\nQue nosotros habláramos\nQue vosotros hablarais\nQue ellos hablaran",
+    "exercises": [
+      {
+        "question": "Conjuguez 'hablar' à l'imparfait du subjonctif pour 'yo'",
+        "options": ["hablara", "hablaras", "habláramos", "hablaran"],
+        "correct_answer": 0,
+        "points": 20
+      },
+      {
+        "question": "Quelle est la terminaison de l'imparfait du subjonctif pour 'nosotros' ?",
+        "options": ["-ra", "-ras", "-ramos", "-ran"],
+        "correct_answer": 2,
+        "points": 20
+      }
+    ]
+  }
+]
